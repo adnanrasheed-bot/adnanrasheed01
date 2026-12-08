@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Malik Adnan // Offensive &amp; Defensive Security Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <!-- Matrix Background Canvas -->
+    <canvas id="matrix-canvas" aria-hidden="true"></canvas>
+    <div class="scanline-overlay" aria-hidden="true"></div>
+
+    <!-- Top HUD Header -->
+    <header class="hud-header">
+        <a href="#home" class="brand">
+            <span class="brand-bracket">[</span>ROOT@ADNAN<span class="brand-bracket">]</span><span class="blink">_</span>
+        </a>
+
+        <nav class="nav-menu" id="navMenu">
+            <a href="#home">01.home</a>
+            <a href="#about">02.profile</a>
+            <a href="#skills">03.arsenal</a>
+            <a href="#labs">04.labs</a>
+            <a href="#contact">05.comms</a>
+        </nav>
+
+        <button class="burger-btn" id="burgerBtn" aria-label="Toggle navigation menu" aria-expanded="false">
+            <i class="fas fa-bars"></i>
+        </button>
+    </header>
+
+    <main>
+        <!-- Hero & Interactive Terminal -->
+        <section id="home" class="hero-section">
+            <div class="hero-grid">
+                <div class="hero-copy">
+                    <div class="status-pill">
+                        <span class="pulse-dot"></span>
+                        SYSTEM STATUS: LEARNING &amp; LABBING
+                    </div>
+                    <h1>Malik <span class="neon-green">Adnan</span></h1>
+                    <h2 class="role-line">
+                        &gt; <span id="typedRole"></span><span class="cursor">|</span>
+                    </h2>
+                    <p class="hero-summary">
+                        Cybersecurity student focused on ethical hacking, network defense, Linux internals, and web vulnerability research. Turning curiosity and packet captures into real security insight.
+                    </p>
+                    <div class="cta-row">
+                        <a href="#labs" class="cyber-btn primary-btn">
+                            <i class="fas fa-terminal"></i> Explore Labs
+                        </a>
+                        <a href="#contact" class="cyber-btn ghost-btn">
+                            <i class="fas fa-lock"></i> Open Comms
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Interactive Mini Terminal -->
+                <div class="terminal-window" role="region" aria-label="Interactive Cyber Terminal">
+                    <div class="terminal-topbar">
+                        <span class="dot red"></span>
+                        <span class="dot yellow"></span>
+                        <span class="dot green"></span>
+                        <span class="terminal-title">adnan@kali: ~/recon</span>
+                    </div>
+                    <div class="terminal-body" id="terminalOutput">
+                        <p class="cmd-line"><span class="prompt">adnan@kali:~$</span> whoami</p>
+                        <p class="cmd-res">malik_adnan — cybersecurity_student [authorized_scope_only]</p>
+                        <p class="cmd-line"><span class="prompt">adnan@kali:~$</span> cat focus.txt</p>
+                        <p class="cmd-res">OWASP Top 10 | Nmap &amp; Wireshark | Linux PrivEsc | Python Scripting</p>
+                        <p class="cmd-hint">Type <code>help</code>, <code>skills</code>, <code>email</code>, or <code>clear</code> and press Enter.</p>
+                    </div>
+                    <form class="terminal-input-row" id="terminalForm">
+                        <label for="terminalInput" class="prompt">adnan@kali:~$</label>
+                        <input
+                            type="text"
+                            id="terminalInput"
+                            autocomplete="off"
+                            spellcheck="false"
+                            placeholder="help"
+                        />
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- Profile / About Section -->
+        <section id="about" class="section-block">
+            <div class="section-heading">
+                <span class="sec-num">02 //</span>
+                <h2>Operator Profile</h2>
+            </div>
+
+            <div class="profile-layout">
+                <div class="profile-card">
+                    <p>
+                        I am <strong>Malik Adnan</strong>, a cybersecurity student building practical skills in offensive reconnaissance and defensive hardening. I break down how protocols, authentication flows, and operating systems behave under edge cases so vulnerabilities can be spotted and fixed early.
+                    </p>
+                    <p>
+                        Most of my study time goes into hands-on virtual labs, packet inspection, privilege escalation practice, and writing small automation scripts for reconnaissance and log analysis.
+                    </p>
+                </div>
+
+                <div class="telemetry-grid">
+                    <div class="telemetry-box">
+                        <span class="telemetry-label">LAB_ENVIRONMENT</span>
+                        <strong class="telemetry-val">Kali / Linux / VMs</strong>
+                    </div>
+                    <div class="telemetry-box">
+                        <span class="telemetry-label">PRIMARY_FOCUS</span>
+                        <strong class="telemetry-val">Web &amp; NetSec</strong>
+                    </div>
+                    <div class="telemetry-box">
+                        <span class="telemetry-label">ETHICS_PROTOCOL</span>
+                        <strong class="telemetry-val">100% Authorized</strong>
+                    </div>
+                    <div class="telemetry-box">
+                        <span class="telemetry-label">DIRECT_UPLINK</span>
+                        <strong class="telemetry-val">malikadnan67363@gmail.com</strong>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills / Arsenal Section -->
+        <section id="skills" class="section-block alt-surface">
+            <div class="section-heading">
+                <span class="sec-num">03 //</span>
+                <h2>Technical Arsenal</h2>
+            </div>
+
+            <div class="cards-grid">
+                <article class="cyber-card">
+                    <div class="card-top">
+                        <i class="fas fa-crosshairs"></i>
+                        <span class="tag">RECON &amp; WEB</span>
+                    </div>
+                    <h3>Web &amp; Vulnerability Analysis</h3>
+                    <p>Testing auth logic, input validation, IDOR/XSS/SQLi concepts in safe lab environments, and HTTP traffic inspection.</p>
+                </article>
+
+                <article class="cyber-card">
+                    <div class="card-top">
+                        <i class="fas fa-shield-halved"></i>
+                        <span class="tag">NETWORKS</span>
+                    </div>
+                    <h3>Network &amp; Traffic Defense</h3>
+                    <p>TCP/IP fundamentals, subnetting, port/service discovery, firewall rules, and packet capture analysis.</p>
+                </article>
+
+                <article class="cyber-card">
+                    <div class="card-top">
+                        <i class="fab fa-linux"></i>
+                        <span class="tag">SYSTEMS</span>
+                    </div>
+                    <h3>Linux &amp; OS Internals</h3>
+                    <p>Command-line workflows, file permissions, processes, bash routines, and isolated virtualization labs.</p>
+                </article>
+
+                <article class="cyber-card">
+                    <div class="card-top">
+                        <i class="fas fa-code"></i>
+                        <span class="tag">AUTOMATION</span>
+                    </div>
+                    <h3>Scripting &amp; Web Stack</h3>
+                    <p>Writing helper scripts for parsing outputs and building clean, responsive front-end interfaces.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Labs & Projects Section -->
+        <section id="labs" class="section-block">
+            <div class="section-heading">
+                <span class="sec-num">04 //</span>
+                <h2>Lab Notes &amp; Security Builds</h2>
+            </div>
+
+            <div class="filter-bar" role="tablist" aria-label="Filter projects by domain">
+                <button class="filter-btn active" data-filter="all">ALL_MODULES</button>
+                <button class="filter-btn" data-filter="network">NETWORK</button>
+                <button class="filter-btn" data-filter="web">WEB_SEC</button>
+                <button class="filter-btn" data-filter="scripting">SCRIPTING</button>
+            </div>
+
+            <div class="labs-grid" id="labsGrid">
+                <article class="lab-card" data-category="network">
+                    <div class="lab-meta">
+                        <span>MODULE_01</span>
+                        <span class="badge">NETWORK</span>
+                    </div>
+                    <h3>LAN Host &amp; Port Recon Helper</h3>
+                    <p>Structured checklist and script workflow for mapping active lab hosts, open ports, and banner states safely.</p>
+                    <div class="lab-tags">
+                        <span>TCP/IP</span>
+                        <span>Port Scanning</span>
+                        <span>Documentation</span>
+                    </div>
+                </article>
+
+                <article class="lab-card" data-category="web">
+                    <div class="lab-meta">
+                        <span>MODULE_02</span>
+                        <span class="badge">WEB_SEC</span>
+                    </div>
+                    <h3>HTTP Header &amp; Auth Audit Notes</h3>
+                    <p>Practical notes on CSP, cookies, session handling, and common web misconfigurations observed in practice labs.</p>
+                    <div class="lab-tags">
+                        <span>HTTP</span>
+                        <span>OWASP</span>
+                        <span>Hardening</span>
+                    </div>
+                </article>
+
+                <article class="lab-card" data-category="scripting">
+                    <div class="lab-meta">
+                        <span>MODULE_03</span>
+                        <span class="badge">SCRIPTING</span>
+                    </div>
+                    <h3>Log &amp; IOC Pattern Parser</h3>
+                    <p>Lightweight utility concept to filter suspicious repeated attempts, status codes, and timestamps from sample logs.</p>
+                    <div class="lab-tags">
+                        <span>Logs</span>
+                        <span>Regex</span>
+                        <span>Triage</span>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section-block alt-surface">
+            <div class="section-heading">
+                <span class="sec-num">05 //</span>
+                <h2>Encrypted Comms</h2>
+            </div>
+
+            <div class="contact-layout">
+                <div class="contact-card">
+                    <h3>Direct Channel</h3>
+                    <p>Reach out for student collaborations, study groups, CTF teammates, or entry-level opportunities.</p>
+
+                    <div class="email-box">
+                        <span id="emailAddress">malikadnan67363@gmail.com</span>
+                        <button type="button" id="copyEmailBtn" class="copy-btn">
+                            <i class="far fa-copy"></i> <span>Copy</span>
+                        </button>
+                    </div>
+                    <p id="copyFeedback" class="feedback-text" aria-live="polite"></p>
+                </div>
+
+                <form id="commsForm" class="comms-form">
+                    <div class="field-group">
+                        <label for="senderName">Codename / Name</label>
+                        <input type="text" id="senderName" name="senderName" placeholder="e.g. Tariq" required />
+                    </div>
+                    <div class="field-group">
+                        <label for="senderEmail">Return Email</label>
+                        <input type="email" id="senderEmail" name="senderEmail" placeholder="name@example.com" required />
+                    </div>
+                    <div class="field-group">
+                        <label for="senderMsg">Payload / Message</label>
+                        <textarea id="senderMsg" name="senderMsg" rows="4" placeholder="Write your message..." required></textarea>
+                    </div>
+                    <button type="submit" class="cyber-btn primary-btn full-width">
+                        <i class="fas fa-paper-plane"></i> Dispatch via Mail Client
+                    </button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="cyber-footer">
+        <p>Malik Adnan // Cybersecurity Student Portfolio</p>
+        <p class="muted">Authorized testing &amp; educational lab work only.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
